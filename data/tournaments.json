@@ -1,16 +1,7 @@
 {
-  "last_updated": "2026-11-28T23:16:04.758611+00:00",
+  "last_updated": "2026-11-29T05:16:47.199867+00:00",
   "source": "PandaScore API",
   "tournaments": [
-    {
-      "id": "22473",
-      "name": "PGL Major — Stage 2",
-      "region": "global",
-      "date": "28 ноя 2026",
-      "major_slots": 24,
-      "status": "Upcoming",
-      "pandascore_id": 22473
-    },
     {
       "id": "22475",
       "name": "PGL Major — Stage 3",

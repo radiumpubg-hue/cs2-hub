@@ -1,15 +1,38 @@
 {
-  "last_updated": "2026-12-10T21:52:58.844513+00:00",
-  "source": "PandaScore API",
+  "last_updated": "2026-12-11T13:23:12.102836+00:00",
+  "source": "Fallback (нет API ключа)",
   "tournaments": [
     {
-      "id": "22476",
-      "name": "PGL Major — Playoffs",
+      "id": "eu_rmr_2025",
+      "name": "European RMR 2025",
+      "region": "europe",
+      "date": "15 июн 2025",
+      "major_slots": 8,
+      "status": "Upcoming"
+    },
+    {
+      "id": "na_rmr_2025",
+      "name": "Americas RMR 2025",
+      "region": "americas",
+      "date": "22 июн 2025",
+      "major_slots": 8,
+      "status": "Upcoming"
+    },
+    {
+      "id": "apac_rmr_2025",
+      "name": "Asia Pacific RMR 2025",
+      "region": "asia",
+      "date": "29 июн 2025",
+      "major_slots": 8,
+      "status": "Upcoming"
+    },
+    {
+      "id": "pgl_major_2025",
+      "name": "PGL Major 2025",
       "region": "global",
-      "date": "10 дек 2026",
+      "date": "15 авг 2025",
       "major_slots": 24,
-      "status": "Upcoming",
-      "pandascore_id": 22476
+      "status": "Upcoming"
     }
   ]
 }

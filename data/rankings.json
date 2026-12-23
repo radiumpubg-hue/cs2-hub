@@ -1,240 +1,330 @@
 {
-  "last_updated": "2026-12-23T04:35:13.653089+00:00",
+  "last_updated": "2026-12-23T13:00:03.078016+00:00",
   "source": "PandaScore API",
   "note": "VRS очки приблизительные — PandaScore не публикует официальный VRS Valve",
   "teams": [
     {
       "global_rank": 1,
-      "name": "Diamant Esports",
-      "acronym": null,
-      "flag": "🏳",
-      "region": "asia",
+      "name": "Young27",
+      "acronym": "Y27",
+      "flag": "🇷🇺",
+      "region": "europe",
       "points": 2500,
       "qualified": true,
-      "pandascore_id": 135913
+      "pandascore_id": 139245
     },
     {
       "global_rank": 2,
-      "name": "Astralis",
-      "acronym": "AST",
-      "flag": "🇩🇰",
+      "name": "LUNTIKI",
+      "acronym": "LUN",
+      "flag": "🏳",
       "region": "europe",
       "points": 2390,
       "qualified": true,
-      "pandascore_id": 3209
+      "pandascore_id": 139594
     },
     {
       "global_rank": 3,
-      "name": "Nice Try",
-      "acronym": null,
-      "flag": "🇺🇦",
-      "region": "europe",
+      "name": "JiJieHao",
+      "acronym": "JJH",
+      "flag": "🇨🇳",
+      "region": "asia",
       "points": 2280,
       "qualified": true,
-      "pandascore_id": 139200
+      "pandascore_id": 126994
     },
     {
       "global_rank": 4,
-      "name": "9z",
-      "acronym": "9z",
-      "flag": "🏳",
-      "region": "americas",
-      "points": 2170,
-      "qualified": true,
-      "pandascore_id": 126709
-    },
-    {
-      "global_rank": 5,
-      "name": "Ryvex",
-      "acronym": null,
-      "flag": "🏳",
-      "region": "europe",
-      "points": 2060,
-      "qualified": true,
-      "pandascore_id": 139041
-    },
-    {
-      "global_rank": 6,
-      "name": "Fraud5",
-      "acronym": null,
-      "flag": "🏳",
-      "region": "europe",
-      "points": 1950,
-      "qualified": true,
-      "pandascore_id": 135064
-    },
-    {
-      "global_rank": 7,
-      "name": "Team chopper",
-      "acronym": "CHO",
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 1840,
-      "qualified": true,
-      "pandascore_id": 139800
-    },
-    {
-      "global_rank": 8,
-      "name": "Team Aunkere",
-      "acronym": "AUNK",
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 1730,
-      "qualified": true,
-      "pandascore_id": 138880
-    },
-    {
-      "global_rank": 9,
-      "name": "Team Shadowkek",
-      "acronym": "Shadowkek",
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 1620,
-      "qualified": false,
-      "pandascore_id": 137747
-    },
-    {
-      "global_rank": 10,
-      "name": "Team OverDrive",
-      "acronym": "OverDrive",
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 1510,
-      "qualified": false,
-      "pandascore_id": 137745
-    },
-    {
-      "global_rank": 11,
-      "name": "FaZe Up Next",
-      "acronym": "FaZe UN",
-      "flag": "🏳",
-      "region": "europe",
-      "points": 1400,
-      "qualified": false,
-      "pandascore_id": 138894
-    },
-    {
-      "global_rank": 12,
-      "name": "Falcons Force",
-      "acronym": "FAL.F",
-      "flag": "🏳",
-      "region": "europe",
-      "points": 1290,
-      "qualified": false,
-      "pandascore_id": 137508
-    },
-    {
-      "global_rank": 13,
-      "name": "BENCHPRESS",
-      "acronym": "TCF",
-      "flag": "🏳",
-      "region": "europe",
-      "points": 1180,
-      "qualified": false,
-      "pandascore_id": 139436
-    },
-    {
-      "global_rank": 14,
-      "name": "The Chosen Few",
-      "acronym": "TCF",
-      "flag": "🇹🇷",
-      "region": "asia",
-      "points": 1070,
-      "qualified": false,
-      "pandascore_id": 131552
-    },
-    {
-      "global_rank": 15,
-      "name": "Team VladRagovsky",
-      "acronym": null,
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 960,
-      "qualified": false,
-      "pandascore_id": 139799
-    },
-    {
-      "global_rank": 16,
-      "name": "Team Solo",
-      "acronym": "Solo",
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 850,
-      "qualified": false,
-      "pandascore_id": 139798
-    },
-    {
-      "global_rank": 17,
-      "name": "Zomblers",
-      "acronym": "ZOMB",
-      "flag": "🇺🇸",
-      "region": "americas",
-      "points": 740,
-      "qualified": false,
-      "pandascore_id": 132891
-    },
-    {
-      "global_rank": 18,
-      "name": "RED Canids Academy",
-      "acronym": "RED.A",
-      "flag": "🇧🇷",
-      "region": "americas",
-      "points": 630,
-      "qualified": false,
-      "pandascore_id": 135505
-    },
-    {
-      "global_rank": 19,
       "name": " alienn academy",
       "acronym": "AA",
       "flag": "🏳",
       "region": "asia",
-      "points": 520,
-      "qualified": false,
+      "points": 2170,
+      "qualified": true,
       "pandascore_id": 139813
     },
     {
-      "global_rank": 20,
-      "name": "Chaos Enforcers",
-      "acronym": "CE",
-      "flag": "🇹🇷",
-      "region": "asia",
-      "points": 410,
-      "qualified": false,
-      "pandascore_id": 139119
-    },
-    {
-      "global_rank": 21,
-      "name": "DQZS",
-      "acronym": "DQZS",
-      "flag": "🇨🇳",
-      "region": "asia",
-      "points": 300,
-      "qualified": false,
-      "pandascore_id": 137523
-    },
-    {
-      "global_rank": 22,
-      "name": "Haze",
-      "acronym": null,
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 190,
-      "qualified": false,
-      "pandascore_id": 139621
-    },
-    {
-      "global_rank": 23,
+      "global_rank": 5,
       "name": "DNK",
       "acronym": "DNK",
       "flag": "🏳",
       "region": "asia",
-      "points": 80,
-      "qualified": false,
+      "points": 2060,
+      "qualified": true,
       "pandascore_id": 138729
     },
     {
+      "global_rank": 6,
+      "name": "Elimai Esports",
+      "acronym": "ELI",
+      "flag": "🏳",
+      "region": "asia",
+      "points": 1950,
+      "qualified": true,
+      "pandascore_id": 139812
+    },
+    {
+      "global_rank": 7,
+      "name": "ZWAW",
+      "acronym": "ZWAW",
+      "flag": "🏳",
+      "region": "asia",
+      "points": 1840,
+      "qualified": true,
+      "pandascore_id": 139038
+    },
+    {
+      "global_rank": 8,
+      "name": "GOOD GAME SPOT",
+      "acronym": "GGS",
+      "flag": "🏳",
+      "region": "europe",
+      "points": 1730,
+      "qualified": true,
+      "pandascore_id": 137996
+    },
+    {
+      "global_rank": 9,
+      "name": "WINNERS",
+      "acronym": "WIN",
+      "flag": "🏳",
+      "region": "asia",
+      "points": 1620,
+      "qualified": false,
+      "pandascore_id": 137762
+    },
+    {
+      "global_rank": 10,
+      "name": "SERA Esport",
+      "acronym": "SERA",
+      "flag": "🇩🇰",
+      "region": "europe",
+      "points": 1510,
+      "qualified": false,
+      "pandascore_id": 130118
+    },
+    {
+      "global_rank": 11,
+      "name": "MASONIC",
+      "acronym": "MSC",
+      "flag": "🇩🇰",
+      "region": "europe",
+      "points": 1400,
+      "qualified": false,
+      "pandascore_id": 127911
+    },
+    {
+      "global_rank": 12,
+      "name": "Diamant Esports",
+      "acronym": null,
+      "flag": "🏳",
+      "region": "asia",
+      "points": 1290,
+      "qualified": false,
+      "pandascore_id": 135913
+    },
+    {
+      "global_rank": 13,
+      "name": "Astralis",
+      "acronym": "AST",
+      "flag": "🇩🇰",
+      "region": "europe",
+      "points": 1180,
+      "qualified": false,
+      "pandascore_id": 3209
+    },
+    {
+      "global_rank": 14,
+      "name": "Nice Try",
+      "acronym": null,
+      "flag": "🇺🇦",
+      "region": "europe",
+      "points": 1070,
+      "qualified": false,
+      "pandascore_id": 139200
+    },
+    {
+      "global_rank": 15,
+      "name": "9z",
+      "acronym": "9z",
+      "flag": "🏳",
+      "region": "americas",
+      "points": 960,
+      "qualified": false,
+      "pandascore_id": 126709
+    },
+    {
+      "global_rank": 16,
+      "name": "Ryvex",
+      "acronym": null,
+      "flag": "🏳",
+      "region": "europe",
+      "points": 850,
+      "qualified": false,
+      "pandascore_id": 139041
+    },
+    {
+      "global_rank": 17,
+      "name": "Fraud5",
+      "acronym": null,
+      "flag": "🏳",
+      "region": "europe",
+      "points": 740,
+      "qualified": false,
+      "pandascore_id": 135064
+    },
+    {
+      "global_rank": 18,
+      "name": "Team chopper",
+      "acronym": "CHO",
+      "flag": "🇷🇺",
+      "region": "europe",
+      "points": 630,
+      "qualified": false,
+      "pandascore_id": 139800
+    },
+    {
+      "global_rank": 19,
+      "name": "Team Aunkere",
+      "acronym": "AUNK",
+      "flag": "🇷🇺",
+      "region": "europe",
+      "points": 520,
+      "qualified": false,
+      "pandascore_id": 138880
+    },
+    {
+      "global_rank": 20,
+      "name": "Team Shadowkek",
+      "acronym": "Shadowkek",
+      "flag": "🇷🇺",
+      "region": "europe",
+      "points": 410,
+      "qualified": false,
+      "pandascore_id": 137747
+    },
+    {
+      "global_rank": 21,
+      "name": "Team OverDrive",
+      "acronym": "OverDrive",
+      "flag": "🇷🇺",
+      "region": "europe",
+      "points": 300,
+      "qualified": false,
+      "pandascore_id": 137745
+    },
+    {
+      "global_rank": 22,
+      "name": "FaZe Up Next",
+      "acronym": "FaZe UN",
+      "flag": "🏳",
+      "region": "europe",
+      "points": 190,
+      "qualified": false,
+      "pandascore_id": 138894
+    },
+    {
+      "global_rank": 23,
+      "name": "Falcons Force",
+      "acronym": "FAL.F",
+      "flag": "🏳",
+      "region": "europe",
+      "points": 80,
+      "qualified": false,
+      "pandascore_id": 137508
+    },
+    {
       "global_rank": 24,
+      "name": "BENCHPRESS",
+      "acronym": "TCF",
+      "flag": "🏳",
+      "region": "europe",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 139436
+    },
+    {
+      "global_rank": 25,
+      "name": "The Chosen Few",
+      "acronym": "TCF",
+      "flag": "🇹🇷",
+      "region": "asia",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 131552
+    },
+    {
+      "global_rank": 26,
+      "name": "Team VladRagovsky",
+      "acronym": null,
+      "flag": "🇷🇺",
+      "region": "europe",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 139799
+    },
+    {
+      "global_rank": 27,
+      "name": "Team Solo",
+      "acronym": "Solo",
+      "flag": "🇷🇺",
+      "region": "europe",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 139798
+    },
+    {
+      "global_rank": 28,
+      "name": "Zomblers",
+      "acronym": "ZOMB",
+      "flag": "🇺🇸",
+      "region": "americas",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 132891
+    },
+    {
+      "global_rank": 29,
+      "name": "RED Canids Academy",
+      "acronym": "RED.A",
+      "flag": "🇧🇷",
+      "region": "americas",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 135505
+    },
+    {
+      "global_rank": 30,
+      "name": "Chaos Enforcers",
+      "acronym": "CE",
+      "flag": "🇹🇷",
+      "region": "asia",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 139119
+    },
+    {
+      "global_rank": 31,
+      "name": "DQZS",
+      "acronym": "DQZS",
+      "flag": "🇨🇳",
+      "region": "asia",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 137523
+    },
+    {
+      "global_rank": 32,
+      "name": "Haze",
+      "acronym": null,
+      "flag": "🇷🇺",
+      "region": "europe",
+      "points": 50,
+      "qualified": false,
+      "pandascore_id": 139621
+    },
+    {
+      "global_rank": 33,
       "name": "Esport Academy Copenhagen",
       "acronym": "EAC",
       "flag": "🇩🇰",
@@ -244,7 +334,7 @@
       "pandascore_id": 138685
     },
     {
-      "global_rank": 25,
+      "global_rank": 34,
       "name": "Invicta",
       "acronym": "Invicta",
       "flag": "🇩🇰",
@@ -254,7 +344,7 @@
       "pandascore_id": 137951
     },
     {
-      "global_rank": 26,
+      "global_rank": 35,
       "name": "Passion Academy",
       "acronym": "PSN.A",
       "flag": "🇺🇦",
@@ -264,7 +354,7 @@
       "pandascore_id": 138281
     },
     {
-      "global_rank": 27,
+      "global_rank": 36,
       "name": "VOIT",
       "acronym": null,
       "flag": "🏳",
@@ -274,7 +364,7 @@
       "pandascore_id": 139739
     },
     {
-      "global_rank": 28,
+      "global_rank": 37,
       "name": "KOMANDA",
       "acronym": null,
       "flag": "🇳🇴",
@@ -284,7 +374,7 @@
       "pandascore_id": 139741
     },
     {
-      "global_rank": 29,
+      "global_rank": 38,
       "name": "Fortress",
       "acronym": "FOR",
       "flag": "🇩🇰",
@@ -294,7 +384,7 @@
       "pandascore_id": 137953
     },
     {
-      "global_rank": 30,
+      "global_rank": 39,
       "name": "Bad Beavers",
       "acronym": "BBV",
       "flag": "🇹🇷",
@@ -304,7 +394,7 @@
       "pandascore_id": 139500
     },
     {
-      "global_rank": 31,
+      "global_rank": 40,
       "name": "PURE",
       "acronym": "PURE",
       "flag": "🏳",
@@ -314,7 +404,7 @@
       "pandascore_id": 138419
     },
     {
-      "global_rank": 32,
+      "global_rank": 41,
       "name": "Wildcard",
       "acronym": "WC",
       "flag": "🇺🇸",
@@ -324,7 +414,7 @@
       "pandascore_id": 135273
     },
     {
-      "global_rank": 33,
+      "global_rank": 42,
       "name": "Sashi Esport",
       "acronym": "SASHI",
       "flag": "🇩🇰",
@@ -334,17 +424,7 @@
       "pandascore_id": 131010
     },
     {
-      "global_rank": 34,
-      "name": "Young27",
-      "acronym": "Y27",
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 139245
-    },
-    {
-      "global_rank": 35,
+      "global_rank": 43,
       "name": "DEPO",
       "acronym": null,
       "flag": "🏳",
@@ -354,7 +434,7 @@
       "pandascore_id": 135915
     },
     {
-      "global_rank": 36,
+      "global_rank": 44,
       "name": "WW Team",
       "acronym": "WW",
       "flag": "🏳",
@@ -364,27 +444,7 @@
       "pandascore_id": 135497
     },
     {
-      "global_rank": 37,
-      "name": "Elimai Esports",
-      "acronym": "ELI",
-      "flag": "🏳",
-      "region": "asia",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 139812
-    },
-    {
-      "global_rank": 38,
-      "name": "LUNTIKI",
-      "acronym": "LUN",
-      "flag": "🏳",
-      "region": "europe",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 139594
-    },
-    {
-      "global_rank": 39,
+      "global_rank": 45,
       "name": "Infinite",
       "acronym": "INF",
       "flag": "🇷🇴",
@@ -394,7 +454,7 @@
       "pandascore_id": 127976
     },
     {
-      "global_rank": 40,
+      "global_rank": 46,
       "name": "TYLOO",
       "acronym": "TYLOO",
       "flag": "🇨🇳",
@@ -404,7 +464,7 @@
       "pandascore_id": 3248
     },
     {
-      "global_rank": 41,
+      "global_rank": 47,
       "name": "OG",
       "acronym": "OG",
       "flag": "🇩🇰",
@@ -414,7 +474,7 @@
       "pandascore_id": 126584
     },
     {
-      "global_rank": 42,
+      "global_rank": 48,
       "name": "KORVAX",
       "acronym": "KVX",
       "flag": "🇪🇸",
@@ -424,7 +484,7 @@
       "pandascore_id": 139806
     },
     {
-      "global_rank": 43,
+      "global_rank": 49,
       "name": "Team Nemesis",
       "acronym": "NEM",
       "flag": "🏳",
@@ -434,7 +494,7 @@
       "pandascore_id": 137289
     },
     {
-      "global_rank": 44,
+      "global_rank": 50,
       "name": "LA FALCONETA",
       "acronym": "LFC",
       "flag": "🏳",
@@ -442,66 +502,6 @@
       "points": 50,
       "qualified": false,
       "pandascore_id": 139754
-    },
-    {
-      "global_rank": 45,
-      "name": "BC.Game Esports",
-      "acronym": "BCG",
-      "flag": "🏳",
-      "region": "europe",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 135177
-    },
-    {
-      "global_rank": 46,
-      "name": "100RA",
-      "acronym": null,
-      "flag": "🏳",
-      "region": "europe",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 138242
-    },
-    {
-      "global_rank": 47,
-      "name": "MASONIC",
-      "acronym": "MSC",
-      "flag": "🇩🇰",
-      "region": "europe",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 127911
-    },
-    {
-      "global_rank": 48,
-      "name": "GRINGOS",
-      "acronym": "GRG",
-      "flag": "🏳",
-      "region": "europe",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 137876
-    },
-    {
-      "global_rank": 49,
-      "name": "FlyQuest",
-      "acronym": "FLY",
-      "flag": "🇺🇸",
-      "region": "americas",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 134746
-    },
-    {
-      "global_rank": 50,
-      "name": "BASEMENT BOYS",
-      "acronym": "BMB",
-      "flag": "🇷🇺",
-      "region": "europe",
-      "points": 50,
-      "qualified": false,
-      "pandascore_id": 136516
     }
   ]
 }
